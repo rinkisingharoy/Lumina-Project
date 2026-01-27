@@ -1,0 +1,83 @@
+
+
+/* ================= HERO ================= */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 1200px;
+  padding: 0 80px;
+}
+
+.hero-title {
+  font-size: 52px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+/* ================= ANIMATED TEXT ================= */
+.animated-text-wrapper {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.animated-text {
+  display: inline-block;
+  white-space: nowrap;
+  animation: slideRightToLeft 22s linear infinite;
+}
+
+@keyframes slideRightToLeft {
+  0% {
+    transform: translateX(120%);
+  }
+  100% {
+    transform: translateX(-120%);
+  }
+}
+
+/* ================= BUTTONS ================= */
+.hero-buttons {
+  margin-top: 28px;
+  display: flex;
+  gap: 16px;
+}
+
+.primary-btn {
+  padding: 12px 26px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  padding: 12px 26px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+
+
+/* ================= FOOTER ================= */
+.footer {
+  padding: 24px;
+  text-align: center;
+  color: #94a3b8;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
